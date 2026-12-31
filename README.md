@@ -33,6 +33,6 @@ O encerramento propôs um desafio prático: durante sete dias, observar e escolh
 
 ## Registros fotográficos
 
-![Registro da palestra no CEUNSP (1)](pictures/IMG_20261008_101756273_HDR.jpg)
+![Registro da palestra no CEUNSP (1)](https://raw.githubusercontent.com/NIZZOLA/Seduc-Out-2026/main/pictures/IMG_20261008_101756273_HDR.jpg)
 
-![Registro da palestra no CEUNSP (2)](pictures/IMG_20261008_101801566_HDR.jpg)
+![Registro da palestra no CEUNSP (2)](https://raw.githubusercontent.com/NIZZOLA/Seduc-Out-2026/main/pictures/IMG_20261008_101801566_HDR.jpg)
